@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --header-height: 76px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 15% 0%, rgba(59, 130, 246, 0.12), transparent 28%),
+    radial-gradient(circle at 82% 12%, rgba(57, 230, 193, 0.12), transparent 30%),
+    linear-gradient(180deg, #071011 0%, #08181b 45%, #071011 100%);
+  color: #eefcf8;
+}
+
+body::selection {
+  background: rgba(57, 230, 193, 0.35);
+}
+
+@layer base {
+  a,
+  button,
+  input,
+  textarea,
+  select {
+    @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-mint;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: linear-gradient(180deg, rgba(13, 28, 29, 0.82), rgba(13, 28, 29, 0.56));
+    border: 1px solid rgba(222, 255, 248, 0.12);
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.28);
+    backdrop-filter: blur(18px);
+  }
+
+  .section-shell {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
